@@ -1,7 +1,22 @@
-#include <pulkan.hpp>
+#include <vulkanized.hpp>
 
-int main() {
-    Pulkan p("Hello World!");
+class MyGame : public App {
+public:
+    void init() override {
 
-    return 0;
+    }
+
+    void update(float deltaTime) override {
+
+    }
+
+    void draw() override {
+
+    }
+
+
+};
+
+App* Vulkanized::getApplication(){
+    return new MyGame();
 }

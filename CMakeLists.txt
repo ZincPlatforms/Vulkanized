@@ -5,6 +5,7 @@ set(CMAKE_CXX_STANDARD 23)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 find_package(Vulkan REQUIRED)
+add_subdirectory(outside/glfw)
 
 add_library(vulkanized STATIC
     vulkanized/pulkan.cpp
